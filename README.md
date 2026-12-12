@@ -45,6 +45,17 @@
       </p>
     </td>
     <td width="50%">
+      <h3><a href="https://github.com/azhruu/clipforge">🎬 ClipForge</a></h3>
+      <p>Local AI video generation studio — upload inspiration videos, paste a script, and generate a complete YouTube-ready video on your own computer. No paid APIs, no limits.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+        <img src="https://img.shields.io/github/stars/azhruu/clipforge?style=flat-square" alt="Stars">
+        <img src="https://img.shields.io/github/last-commit/azhruu/clipforge?style=flat-square" alt="Last commit">
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
       <h3><a href="https://github.com/azhruu/dsa-java">☕ dsa-java</a></h3>
       <p>Classic data structures implemented from scratch in Java — linked lists, stacks, queues, trees, heaps, hashing and graphs, each with a runnable demo.</p>
       <p>
@@ -53,8 +64,6 @@
         <img src="https://img.shields.io/github/last-commit/azhruu/dsa-java?style=flat-square" alt="Last commit">
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%">
       <h3><a href="https://github.com/azhruu/expense-tracker">💰 expense-tracker</a></h3>
       <p>Personal finance web app — income &amp; expense tracking, monthly budgets with progress bars and CSV import/export. Runs fully in the browser.</p>
@@ -64,6 +73,8 @@
         <img src="https://img.shields.io/github/last-commit/azhruu/expense-tracker?style=flat-square" alt="Last commit">
       </p>
     </td>
+  </tr>
+  <tr>
     <td width="50%">
       <h3><a href="https://github.com/azhruu/py-toolkit">🐍 py-toolkit</a></h3>
       <p>Everyday command-line tools in pure Python — folder organizer, duplicate finder and batch renamer. Standard library only, nothing to install.</p>
@@ -73,8 +84,6 @@
         <img src="https://img.shields.io/github/last-commit/azhruu/py-toolkit?style=flat-square" alt="Last commit">
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%">
       <h3><a href="https://github.com/azhruu/taskflow">🗂️ taskflow</a></h3>
       <p>A lightweight Kanban board in the browser — add tasks and drag them from To Do to Done, with automatic local saving.</p>
@@ -84,6 +93,8 @@
         <img src="https://img.shields.io/github/last-commit/azhruu/taskflow?style=flat-square" alt="Last commit">
       </p>
     </td>
+  </tr>
+  <tr>
     <td width="50%">
       <h3><a href="https://github.com/azhruu/notevault">🗒️ notevault</a></h3>
       <p>Markdown notes with a live rendered preview and instant full-text search. Everything stays in the browser.</p>
@@ -93,8 +104,6 @@
         <img src="https://img.shields.io/github/last-commit/azhruu/notevault?style=flat-square" alt="Last commit">
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%">
       <h3><a href="https://github.com/azhruu/shortly">🔗 shortly</a></h3>
       <p>A tiny URL shortener API in pure Node.js — zero dependencies. Shorten links, redirect with click tracking, JSON persistence.</p>
@@ -104,7 +113,9 @@
         <img src="https://img.shields.io/github/last-commit/azhruu/shortly?style=flat-square" alt="Last commit">
       </p>
     </td>
-    <td width="50%">
+  </tr>
+  <tr>
+    <td colspan="2">
       <h3><a href="https://github.com/azhruu/dsa-cpp">⚙️ dsa-cpp</a></h3>
       <p>Classic data structures from scratch in modern C++17 — header-only templates with RAII memory management and runnable demos.</p>
       <p>
