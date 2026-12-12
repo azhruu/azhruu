@@ -119,7 +119,7 @@
 ### 📈 GitHub activity
 
 <p align="center">
-  <img src="contribution-streak.svg" alt="Contribution streak">
+  <img src="activity.svg" alt="GitHub activity" width="880">
 </p>
 
 ---

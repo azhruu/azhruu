@@ -1,4 +1,4 @@
-name: Update contribution streak card
+name: Update activity card
 
 on:
   schedule:
@@ -13,16 +13,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Regenerate streak card
-        run: python3 .github/scripts/gen_streak_svg.py contribution-streak.svg
+      - name: Regenerate activity card
+        run: python3 .github/scripts/gen_activity_svg.py activity.svg
       - name: Commit if changed
         run: |
-          if git diff --quiet -- contribution-streak.svg; then
+          if git diff --quiet -- activity.svg; then
             echo "Card is already up to date"
           else
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add contribution-streak.svg
-            git commit -m "chore: refresh contribution streak card"
+            git add activity.svg
+            git commit -m "chore: refresh activity card"
             git push
           fi
