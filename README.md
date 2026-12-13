@@ -35,22 +35,13 @@
 
 <table>
   <tr>
-    <td width="50%">
+    <td width="100%" colspan="2">
       <h3><a href="https://github.com/azhruu/AlgoViz">📊 AlgoViz</a></h3>
       <p>Interactive DSA visualizer — sorting, searching, trees, graphs and pathfinding, animated step by step with live metrics. Zero dependencies.</p>
       <p>
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
         <img src="https://img.shields.io/github/stars/azhruu/AlgoViz?style=flat-square" alt="Stars">
         <img src="https://img.shields.io/github/last-commit/azhruu/AlgoViz?style=flat-square" alt="Last commit">
-      </p>
-    </td>
-    <td width="50%">
-      <h3><a href="https://github.com/azhruu/clipforge">🎬 ClipForge</a></h3>
-      <p>Local AI video generation studio — upload inspiration videos, paste a script, and generate a complete YouTube-ready video on your own computer. No paid APIs, no limits.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-        <img src="https://img.shields.io/github/stars/azhruu/clipforge?style=flat-square" alt="Stars">
-        <img src="https://img.shields.io/github/last-commit/azhruu/clipforge?style=flat-square" alt="Last commit">
       </p>
     </td>
   </tr>
