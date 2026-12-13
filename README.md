@@ -36,7 +36,7 @@
 <table>
   <tr>
     <td width="100%" colspan="2">
-      <h3><a href="https://github.com/azhruu/AlgoViz">📊 AlgoViz</a></h3>
+      <h3><a href="https://github.com/azhruu/AlgoViz">📊 AlgoViz</a> · <a href="https://azhruu.github.io/AlgoViz/">▶ Live demo</a></h3>
       <p>Interactive DSA visualizer — sorting, searching, trees, graphs and pathfinding, animated step by step with live metrics. Zero dependencies.</p>
       <p>
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
@@ -56,7 +56,7 @@
       </p>
     </td>
     <td width="50%">
-      <h3><a href="https://github.com/azhruu/expense-tracker">💰 expense-tracker</a></h3>
+      <h3><a href="https://github.com/azhruu/expense-tracker">💰 expense-tracker</a> · <a href="https://azhruu.github.io/expense-tracker/">▶ Live demo</a></h3>
       <p>Personal finance web app — income &amp; expense tracking, monthly budgets with progress bars and CSV import/export. Runs fully in the browser.</p>
       <p>
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
