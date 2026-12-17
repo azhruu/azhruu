@@ -106,13 +106,22 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2">
+    <td width="50%">
       <h3><a href="https://github.com/azhruu/dsa-cpp">⚙️ dsa-cpp</a></h3>
       <p>Classic data structures from scratch in modern C++17 — header-only templates with RAII memory management and runnable demos.</p>
       <p>
         <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
         <img src="https://img.shields.io/github/stars/azhruu/dsa-cpp?style=flat-square" alt="Stars">
         <img src="https://img.shields.io/github/last-commit/azhruu/dsa-cpp?style=flat-square" alt="Last commit">
+      </p>
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/azhruu/plagiarism-humanizer">🔍 plagiarism-humanizer</a></h3>
+      <p>Plagiarism checker &amp; humanizer in the browser — check your text against a source for overlapping phrases, then rewrite stiff writing into natural text. Zero dependencies, nothing uploaded.</p>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+        <img src="https://img.shields.io/github/stars/azhruu/plagiarism-humanizer?style=flat-square" alt="Stars">
+        <img src="https://img.shields.io/github/last-commit/azhruu/plagiarism-humanizer?style=flat-square" alt="Last commit">
       </p>
     </td>
   </tr>
