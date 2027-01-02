@@ -116,7 +116,7 @@
       </p>
     </td>
     <td width="50%">
-      <h3><a href="https://github.com/azhruu/plagiarism-humanizer">🔍 plagiarism-humanizer</a></h3>
+      <h3><a href="https://github.com/azhruu/plagiarism-humanizer">🔍 plagiarism-humanizer</a> · <a href="https://plagiarism-humanizer-three.vercel.app/">▶ Live demo</a></h3>
       <p>Plagiarism checker &amp; humanizer in the browser — check your text against a source for overlapping phrases, then rewrite stiff writing into natural text. Zero dependencies, nothing uploaded.</p>
       <p>
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
